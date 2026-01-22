@@ -1,0 +1,217 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #0f172a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* CONTAINER (reduced height) */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 10px 18px;   /* ⬅ reduced */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* LOGO (smaller) */
+.logo {
+    color: #ffffff;
+    font-size: 20px;     /* ⬅ reduced */
+    font-weight: 700;
+}
+
+/* NAV LINKS */
+.nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;           /* ⬅ reduced */
+}
+
+.nav ul li a {
+    color: #cbd5f5;
+    text-decoration: none;
+    font-size: 14px;     /* ⬅ reduced */
+    position: relative;
+    transition: color 0.3s;
+}
+
+/* HOVER UNDERLINE */
+.nav ul li a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: #38bdf8;
+    left: 0;
+    bottom: -4px;        /* ⬅ reduced */
+    transition: 0.3s;
+}
+
+.nav ul li a:hover::after {
+    width: 100%;
+}
+
+.nav ul li a:hover {
+    color: #ffffff;
+}
+
+/* BUTTON (smaller) */
+.btn {
+    background: #38bdf8;
+    color: #0f172a !important;
+    padding: 6px 12px;   /* ⬅ reduced */
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+}
+
+/* HAMBURGER */
+#menu-toggle {
+    display: none;
+}
+
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 4px;            /* ⬅ reduced */
+}
+
+.hamburger span {
+    width: 22px;         /* ⬅ reduced */
+    height: 2px;         /* ⬅ reduced */
+    background: #ffffff;
+    border-radius: 3px;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav {
+        position: absolute;
+        top: 56px;       /* ⬅ reduced navbar height */
+        left: 0;
+        width: 100%;
+        background: #020617;
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.4s ease;
+    }
+
+    .nav ul {
+        flex-direction: column;
+        padding: 16px;
+        gap: 14px;
+    }
+
+    #menu-toggle:checked ~ .nav {
+        max-height: 260px;
+    }
+}
+
+/* ADD-CUSTOM-CSS */
+.header-name {
+    color: rgb(18, 17, 17);
+    text-align: center;
+    margin-left: 45%;
+    margin-top: 5px;
+}
+
+.footer1 p {
+    text-align: center;
+}
+
+p a {
+    text-decoration: none;
+}
+
+/* BUTTON-ANIMATION-CSS */
+/* WRAPPER */
+.btn-wrapper {
+    text-align: center;
+}
+
+/* BUTTON */
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px 42px;
+    background: #e53935;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 700;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 0 25px rgba(229, 57, 53, 0.6);
+    animation: pulse 2s infinite;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ICON */
+.whatsapp-btn i {
+    font-size: 24px;
+}
+
+/* HOVER */
+.whatsapp-btn:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 45px rgba(229, 57, 53, 0.9);
+}
+
+/* CLICK RIPPLE */
+.whatsapp-btn::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 0;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+/* PULSE ANIMATION */
+@keyframes pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(229, 57, 53, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 20px rgba(229, 57, 53, 0);
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(229, 57, 53, 0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .whatsapp-btn {
+        padding: 14px 28px;
+        font-size: 15px;
+    }
+
+    .whatsapp-btn i {
+        font-size: 20px;
+    }
+}

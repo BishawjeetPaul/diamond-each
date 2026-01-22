@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- BASIC META -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO META -->
+    <title>Lotus365 | India's Trusted</title>
+    <meta name="description" content="Short, meaningful description of your website (150–160 characters).">
+    <meta name="keywords" content="HTML, CSS, JavaScript, Laravel, Django, Web Development">
+    <meta name="author" content="Your Name">
+    <meta name="robots" content="index, follow">
+
+    <!-- CANONICAL -->
+    <link rel="canonical" href="https://www.example.com/">
+
+    <!-- FAVICONS -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <!-- THEME COLOR -->
+    <meta name="theme-color" content="#0a234f">
+
+    <!-- OPEN GRAPH (Facebook / LinkedIn) -->
+    <meta property="og:title" content="Website Title">
+    <meta property="og:description" content="Short description for social sharing.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.example.com">
+    <meta property="og:image" content="https://www.example.com/og-image.jpg">
+
+    <!-- TWITTER CARD -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Website Title">
+    <meta name="twitter:description" content="Short description for Twitter.">
+    <meta name="twitter:image" content="https://www.example.com/twitter-image.jpg">
+
+    <!-- STYLES -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- FONTS (OPTIONAL) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        body {
+            background: radial-gradient(circle at top, #0f766e, #020617);
+        }
+        .perspective {
+            perspective: 1200px;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        @keyframes float {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-16px); }
+        }
+        @keyframes blink {
+            0%, 100% {
+                opacity: 1;
+                box-shadow: 0 0 20px rgba(239, 59, 59, 0.8);
+            }
+            50% {
+                opacity: 0.4;
+                box-shadow: 0 0 40px rgb(232, 56, 144);
+            }
+        }
+        .animate-blink {
+            animation: blink 1.2s infinite;
+        }
+        @keyframes popup {
+            from { transform: scale(0.85); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+        .perspective {
+            perspective: 1200px;
+        }
+        .rotate-y-180 {
+            transform: rotateY(180deg);
+        }
+        @keyframes float {
+            0%,100% { transform: translateY(0); }
+            50% { transform: translateY(-16px); }
+        }
+        @keyframes blink {
+            0%, 100% {
+                opacity: 1;
+                box-shadow: 0 0 20px rgba(239, 59, 59, 0.8);
+            }
+            50% {
+                opacity: 0.4;
+                box-shadow: 0 0 40px rgb(232, 56, 144);
+            }
+        }
+        .animate-blink {
+            animation: blink 1.2s infinite;
+        }
+        @keyframes popup {
+            from { transform: scale(0.85); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+    </style>
+</head>
+
+<body class="bg-white text-gray-600 dark:bg-gray-900 dark:text-gray-300">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="w-full bg-[#0b2348]">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex items-center justify-between h-16">
+
+                <!-- LOGO -->
+                <div class="flex items-center gap-2">
+                    <h3 class="h-8 w-auto">Skill Educations</h3>
+                </div>
+
+                <!-- DESKTOP MENU -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+                    <a href="#" class="text-yellow-400 hover:text-yellow-300">Home</a>
+                    <a href="#" class="text-white hover:text-yellow-300">About Us</a>
+                    <a href="#" class="text-white hover:text-yellow-300">Courses</a>
+                    <a href="#" class="text-white hover:text-yellow-300">Latest Updates</a>
+                    <a href="#" class="text-white hover:text-yellow-300">Blog</a>
+                    <a href="#" class="text-white hover:text-yellow-300">Contact Us</a>
+                </nav>
+
+                <!-- SIGN IN BUTTON -->
+                <div class="hidden md:block">
+                    <a href="#"
+                       class="bg-yellow-400 text-black px-4 py-2 rounded-md text-sm font-semibold hover:bg-yellow-300 transition">
+                        Sign in
+                    </a>
+                </div>
+
+                <!-- MOBILE MENU BUTTON -->
+                <button id="menuBtn"
+                        class="md:hidden text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-width="2"
+                              d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- MOBILE MENU -->
+        <div id="mobileMenu"
+             class="md:hidden hidden bg-[#0b2348] border-t border-blue-900">
+            <nav class="flex flex-col px-4 py-4 space-y-3 text-sm">
+                <a href="#" class="text-yellow-400">Home</a>
+                <a href="#" class="text-white">About Us</a>
+                <a href="#" class="text-white">Courses</a>
+                <a href="#" class="text-white">Latest Updates</a>
+                <a href="#" class="text-white">Blog</a>
+                <a href="#" class="text-white">Contact Us</a>
+
+                <a href="#"
+                   class="mt-3 bg-yellow-400 text-black px-4 py-2 rounded-md text-center font-semibold">
+                    Sign in
+                </a>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- MAIN-CONTENT -->
+    <!-- HERO SECTION -->
+    <section class="relative w-full min-h-[80vh] flex items-center overflow-hidden">
+
+        <!-- Background Image -->
+        <img src="{{ asset('assets/images/hero-bg.jpg') }}"
+            alt="University Guidance"
+            class="absolute inset-0 w-full h-full object-cover">
+
+        <!-- Gradient Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-r from-[#f3b59c]/90 via-[#8c7bb8]/90 to-[#3b3f9f]/90"></div>
+
+        <!-- Content -->
+        <div class="relative z-10 max-w-7xl mx-auto px-6 py-16 w-full">
+            <div class="max-w-3xl mx-auto text-center">
+
+                <h1 class="text-white font-bold leading-tight text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
+                    How to Choose the Best University<br class="hidden sm:block">
+                    for Your Career Goals
+                </h1>
+
+
+                <p class="mt-5 text-gray-100 text-sm sm:text-base md:text-lg max-w-2xl mx-auto">
+                    Discover expert guidance to select the right university aligned with your dreams.
+                    Get personalized advice, top university options, and complete support for your
+                    academic and professional success.
+                </p>
+
+                <button
+                    class="mt-7 inline-flex items-center justify-center
+                        bg-yellow-400 text-[#0a234f]
+                        font-semibold text-base sm:text-lg
+                        px-8 py-2 rounded-md
+                        hover:bg-yellow-300 transition">
+                    Contact Us
+                </button>
+            </div>
+
+
+            <!-- Social Icons -->
+            <div class="absolute right-6 bottom-24 hidden md:flex items-center gap-3">
+                <a href="#" class="w-9 h-9 rounded-full bg-yellow-400 text-[#0a234f] flex items-center justify-center hover:bg-yellow-300 transition">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="w-9 h-9 rounded-full bg-yellow-400 text-[#0a234f] flex items-center justify-center hover:bg-yellow-300 transition">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+                <a href="#" class="w-9 h-9 rounded-full bg-yellow-400 text-[#0a234f] flex items-center justify-center hover:bg-yellow-300 transition">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="w-9 h-9 rounded-full bg-yellow-400 text-[#0a234f] flex items-center justify-center hover:bg-yellow-300 transition">
+                    <i class="fab fa-youtube"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- AUTO SCROLL TICKER -->
+        <div class="absolute bottom-0 left-0 w-full bg-yellow-400 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6">
+
+                <div class="relative w-full overflow-hidden">
+                    <div id="ticker"
+                        class="flex items-center gap-8 py-3 text-[#0a234f] font-semibold text-sm sm:text-base whitespace-nowrap">
+
+                        <!-- Duplicate content for seamless loop -->
+                        <span>Cucata University form fill 2025–26</span>
+                        <span>✱</span>
+                        <span>Cucata University form fill 2025–26</span>
+                        <span>✱</span>
+                        <span>Cucata University form fill 2025–26</span>
+
+                        <span class="ml-8">Cucata University form fill 2025–26</span>
+                        <span>✱</span>
+                        <span>Cucata University form fill 2025–26</span>
+                        <span>✱</span>
+                        <span>Cucata University form fill 2025–26</span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-------- STUDENT-LOVE ---------->
+    
+
+    <!------------------------------------------------------->
+    <!------------------------------------------------------->
+    <!-- POPUP OVERLAY -->
+    <div id="popup"
+        class="fixed inset-0 z-50 hidden
+        flex items-center justify-center
+        bg-black/70 backdrop-blur-sm
+        px-4">
+
+        <!-- POPUP BOX -->
+        <div class="bg-black text-gray-800
+            w-[960px] sm:w-[1020px] md:w-[1080px]
+            h-[580px] sm:h-[600px] md:h-[640px]
+            rounded-2xl shadow-2xl
+            p-6 sm:p-8
+            relative overflow-hidden
+            animate-[popup_0.35s_ease-out]">
+
+
+            <!-- CLOSE BUTTON -->
+            <!-- <button onclick="closePopup()"
+                    class="absolute top-3 right-4
+                        text-2xl text-gray-500
+                        hover:text-red-500">
+                ×
+            </button> -->
+
+            <!-- MAIN-CONTENT -->
+            <!-- NAVBAR -->
+            <nav class="bg-white/95 shadow-md">
+                <div class="max-w-7xl mx-auto px-4 py-3 flex justify-center sm:justify-start">
+                    <h1 class="text-lg sm:text-xl font-bold text-emerald-600">
+                        LOTUS<span class="text-yellow-500">365</span>
+                    </h1>
+                </div>
+            </nav>
+
+            <!-- HERO SECTION -->
+            <section class="max-w-7xl mx-auto px-4 py-12 sm:py-16
+                        grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+                <!-- LEFT CONTENT -->
+                <div class="space-y-5 text-center lg:text-left">
+
+                    <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight">
+                        India’s <span class="text-yellow-400">Trusted</span><br>
+                        <span class="text-emerald-400">LOTUS365</span>
+                    </h2>
+
+                    <p class="text-base sm:text-lg text-gray-200 max-w-xl mx-auto lg:mx-0">
+                        Your W!nn!ng Exchange with 500+ Live Ca$ino Game$% and Instant Withdrawals.
+                    </p>
+
+                    <!-- BONUS BOXES -->
+                    <div class="flex justify-center lg:justify-start flex-wrap gap-4">
+
+                        <div class="group relative bg-yellow-400 text-black px-5 py-3 rounded-xl 
+                                    font-bold text-center shadow-lg
+                                    transition-all duration-300
+                                    hover:-translate-y-2 hover:scale-105">
+                            <div class="absolute inset-0 rounded-xl bg-yellow-300 opacity-0 blur-xl
+                                        group-hover:opacity-60 transition"></div>
+                            <div class="relative text-sm sm:text-base">
+                                10%<br><span class="text-xs sm:text-sm">On First Deposit</span>
+                            </div>
+                        </div>
+
+                        <div class="group relative bg-yellow-300 text-black px-5 py-3 rounded-xl 
+                                    font-bold text-center shadow-lg
+                                    transition-all duration-300
+                                    hover:-translate-y-2 hover:scale-105">
+                            <div class="absolute inset-0 rounded-xl bg-yellow-400 opacity-0 blur-xl
+                                        group-hover:opacity-60 transition"></div>
+                            <div class="relative text-sm sm:text-base">
+                                5%<br><span class="text-xs sm:text-sm">Every Deposit</span>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- CTA BUTTON -->
+                    <div class="flex justify-center lg:justify-start">
+                        <a href="#"
+                        class="inline-flex items-center gap-3 mt-6
+                                bg-gradient-to-r from-red-500 to-pink-600
+                                px-7 py-3 sm:px-8 sm:py-4
+                                rounded-full font-bold
+                                text-base sm:text-lg
+                                shadow-2xl
+                                hover:scale-105 transition
+                                animate-blink">
+                            CHAT NOW
+                            <span class="bg-white text-red-600 rounded-full px-3 py-1">→</span>
+                        </a>
+                    </div>
+
+
+                    <p class="text-xs sm:text-sm text-gray-300 mt-3">
+                        ✅ 24×7 Instant Support & Guaranteed Withdrawals
+                    </p>
+                </div>
+
+                <!-- RIGHT IMAGE -->
+                <div class="relative flex justify-center group perspective">
+
+                    <div class="absolute inset-0 rounded-3xl
+                                bg-gradient-to-r from-emerald-400 via-yellow-400 to-pink-500
+                                opacity-0 blur-2xl
+                                group-hover:opacity-60 transition duration-500">
+                    </div>
+
+                    <img src="images/poster.jpeg"
+                        alt="Mobile App"
+                        class="relative
+                                w-[180px] sm:w-[210px] md:w-[260px] lg:w-[300px]
+                                rounded-3xl
+                                transition-all duration-700 ease-out
+                                transform-gpu
+                                group-hover:scale-110
+                                lg:group-hover:rotate-y-180
+                                drop-shadow-[0_30px_40px_rgba(0,0,0,0.7)]
+                                animate-[float_4s_ease-in-out_infinite]">
+
+                </div>
+
+            </section>
+            <div class="bg-black
+                            w-full max-w-7xl mx-auto
+                            text-center
+                            py-4
+                            text-xs sm:text-sm
+                            text-white">
+                    © 2026 Lotus365. All Rights Reserved.
+                </div>
+        </div>
+        
+    </div>
+
+    <!-- PAGE CONTENT -->
+    <!-- <div class="min-h-screen flex items-center justify-center text-gray-300">
+        <p>Background page content</p>
+    </div> -->
+
+    <!-- FOOTER -->
+
+
+    <script>
+        // MAIN-CONTENT //
+        document.getElementById('menuBtn').addEventListener('click', function () {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        });
+
+        // ------AUTO SCROLL TICKER------//
+        const ticker = document.getElementById('ticker');
+        let scrollSpeed = 0.5; // speed control
+        let position = 0;
+
+        function scrollTicker() {
+            position -= scrollSpeed;
+
+            if (Math.abs(position) >= ticker.scrollWidth / 2) {
+                position = 0;
+            }
+
+            ticker.style.transform = `translateX(${position}px)`;
+            requestAnimationFrame(scrollTicker);
+        }
+
+        scrollTicker();
+
+        // Pause on hover
+        ticker.addEventListener('mouseenter', () => scrollSpeed = 0);
+        ticker.addEventListener('mouseleave', () => scrollSpeed = 0.5);
+
+        // ------SLIDER------//
+        const slider = document.getElementById('slider');
+
+        function slideLeft() {
+        slider.scrollBy({ left: -300, behavior: 'smooth' });
+        }
+
+        function slideRight() {
+            slider.scrollBy({ left: 300, behavior: 'smooth' });
+        }
+        // ----------------------------------------------------- //
+
+        document.addEventListener("DOMContentLoaded", () => {
+            const popup = document.getElementById("popup");
+
+            // OPEN popup automatically
+            setTimeout(() => {
+                popup.classList.remove("hidden");   // SHOW overlay + popup
+                document.body.classList.add("overflow-hidden");
+            }, 800);
+
+            // CLOSE when clicking outside popup box
+            popup.addEventListener("click", (e) => {
+                if (e.target === popup) {
+                    closePopup();
+                }
+            });
+        });
+
+        function closePopup() {
+            const popup = document.getElementById("popup");
+            popup.classList.add("hidden");          // HIDE overlay + popup
+            document.body.classList.remove("overflow-hidden");
+        }
+        console.log(popup.classList.contains("hidden"));
+    </script>
+
+    <!-- GSAP -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+    <!-- <script src="assets/js/script.js"></script> -->
+
+</body>
+</html>
